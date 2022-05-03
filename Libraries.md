@@ -1,2 +1,0 @@
-# Serial
-# I2c
